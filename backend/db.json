@@ -1,0 +1,117 @@
+{
+  "programs": [
+    {
+      "id": 1,
+      "title": "Bachelor of Business Administration (BBA)",
+      "level": "Bachelor",
+      "school": "School of Business",
+      "description": "Manual placeholder description.",
+      "highlights": ["Modern curriculum", "Project-based learning", "Career support"]
+    },
+    {
+      "id": 2,
+      "title": "Computer Science",
+      "level": "Bachelor",
+      "school": "School of IT and Engineering",
+      "description": "Manual placeholder description.",
+      "highlights": ["Modern curriculum", "Project-based learning", "Career support"]
+    },
+    {
+      "id": 3,
+      "title": "MBA (Master of Business Administration)",
+      "level": "Master",
+      "description": "Manual placeholder description.",
+      "highlights": ["Flexible schedule", "Leadership focus", "Industry projects"]
+    }
+  ],
+  "news": [
+    {
+      "id": 1,
+      "title": "Sample News Item",
+      "date": "2025-12-27",
+      "summary": "Short manual summary."
+    }
+  ],
+  "events": [
+    {
+      "id": 1,
+      "title": "Sample Event",
+      "date": "2026-01-10",
+      "location": "Baku",
+      "summary": "Short manual event summary."
+    }
+  ],
+  "admissions": [
+  {
+    "id": 1,
+    "level": "Bachelor",
+    "title": "Bachelor Admissions",
+    "deadline": "2026-04-30",
+    "requirements": [
+      "Online application form",
+      "High school transcript",
+      "English proficiency (if applicable)",
+      "Identification document"
+    ],
+    "steps": [
+      "Choose your program",
+      "Prepare documents",
+      "Submit online application",
+      "Wait for evaluation and decision"
+    ],
+    "contacts": {
+      "email": "admissions@ada.edu.az",
+      "phone": "+994 12 437 32 35"
+    }
+  },
+  {
+    "id": 2,
+    "level": "Master",
+    "title": "Master Admissions",
+    "deadline": "2026-06-15",
+    "requirements": [
+      "Online application form",
+      "Bachelor diploma/transcript",
+      "CV",
+      "Motivation letter",
+      "English proficiency (IELTS/TOEFL if required)"
+    ],
+    "steps": [
+      "Select master program",
+      "Upload required documents",
+      "Interview (if required)",
+      "Admission decision"
+    ],
+    "contacts": {
+      "email": "graduate.admissions@ada.edu.az",
+      "phone": "+994 12 437 32 35"
+    }
+  }
+  ],
+  "about_pages": [
+  {
+    "id": "ada-university",
+    "title": "ADA University",
+    "content": "ADA University is a higher education institution focused on developing future leaders through academic excellence and innovation."
+  },
+  {
+    "id": "italy-azerbaijan-university",
+    "title": "Italy–Azerbaijan University",
+    "content": "Italy–Azerbaijan University is a collaborative initiative aimed at expanding academic opportunities and international partnerships."
+  } 
+  ],
+  "faculties": [
+  {
+    "id": 1,
+    "slug": "business",
+    "name": "School of Business",
+    "description": "Business education with focus on leadership, entrepreneurship, and analytics."
+  },
+  {
+    "id": 2,
+    "slug": "ite",
+    "name": "School of IT and Engineering",
+    "description": "Engineering and computing programs with practical, project-based learning."
+  }
+  ]
+}
